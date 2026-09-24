@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutuja Nevase | Aspiring Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 font-sans transition-colors duration-300 min-h-screen flex flex-col antialiased selection:bg-indigo-500 selection:text-white">
+
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-200/50 dark:border-slate-800/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl gradient-bg flex items-center justify-center text-white font-bold text-xl shadow-md group-hover:scale-105 transition-transform duration-300">
+                        RN
+                    </div>
+                    <span class="font-bold text-lg sm:text-xl tracking-tight text-slate-900 dark:text-white">
+                        Rutuja<span class="text-brand-500">.dev</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8 font-medium text-sm">
+                    <a href="#about" class="hover:text-brand-500 dark:hover:text-brand-accent transition-colors">About</a>
+                    <a href="#skills" class="hover:text-brand-500 dark:hover:text-brand-accent transition-colors">Skills</a>
+                    <a href="#projects" class="hover:text-brand-500 dark:hover:text-brand-accent transition-colors">Projects</a>
+                    <a href="#experience" class="hover:text-brand-500 dark:hover:text-brand-accent transition-colors">Experience</a>
+                    <a href="#certificates" class="hover:text-brand-500 dark:hover:text-brand-accent transition-colors">Certifications</a>
+                    <a href="#contact" class="hover:text-brand-500 dark:hover:text-brand-accent transition-colors">Contact</a>
+                </div>
+
+                <div class="flex items-center space-x-3">
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <i class="fa-solid fa-moon dark:hidden text-lg"></i>
+                        <i class="fa-solid fa-sun hidden dark:block text-lg text-amber-400"></i>
+                    </button>
+
+                    <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold rounded-xl text-white gradient-bg shadow-md hover:opacity-95 transition-opacity duration-200">
+                        Get In Touch
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenu" class="hidden md:hidden border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
+            <a href="#skills" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Skills</a>
+            <a href="#projects" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
+            <a href="#experience" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Experience</a>
+            <a href="#certificates" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Certifications</a>
+            <a href="#contact" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+        <!-- Glowing Background Orbs -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-gradient-to-tr from-brand-500/20 to-brand-purple/20 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+        <div class="absolute top-1/3 right-10 w-72 h-72 bg-brand-accent/20 rounded-full blur-3xl -z-10 pointer-events-none animate-pulse-slow"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-50 dark:bg-brand-500/10 border border-brand-100 dark:border-brand-500/20 text-brand-600 dark:text-brand-accent text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        <span>Available for Entry-Level Roles</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                        Hello, I'm <br class="hidden sm:inline"/>
+                        <span class="gradient-text">Rutuja Nevase</span>
+                    </h1>
+
+                    <p class="text-xl sm:text-2xl font-medium text-slate-600 dark:text-slate-300">
+                        Aspiring Web Developer & BBA(CA) Graduate
+                    </p>
+
+                    <p class="text-slate-600 dark:text-slate-400 max-w-2xl text-base sm:text-lg leading-relaxed mx-auto lg:mx-0">
+                        Passionate about crafting intuitive, responsive, and visually appealing web interfaces. Combining analytical thinking with modern front-end technologies to turn ideas into seamless digital experiences.
+                    </p>
+
+                    <div class="pt-4 flex flex-wrap gap-4 justify-center lg:justify-start items-center">
+                        <a href="#projects" class="px-6 py-3.5 rounded-xl font-semibold text-white gradient-bg shadow-lg hover:shadow-indigo-500/25 hover:opacity-95 transition-all duration-300 flex items-center space-x-2">
+                            <span>Explore My Projects</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="https://github.com/rutujanevase-coder" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl font-semibold bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700/50 shadow-sm transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-brands fa-github text-lg"></i>
+                            <span>GitHub Profile</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Stats Badges -->
+                    <div class="pt-8 grid grid-cols-3 gap-4 border-t border-slate-200 dark:border-slate-800/80 max-w-lg mx-auto lg:mx-0 text-center">
+                        <div class="p-2">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">BBA(CA)</div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Degree Completed</div>
+                        </div>
+                        <div class="p-2 border-x border-slate-200 dark:border-slate-800">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">2+</div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Core Projects</div>
+                        </div>
+                        <div class="p-2">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">1 Month</div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Industry Internship</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Graphic / Code Mockup Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <div class="absolute -inset-1 gradient-bg rounded-3xl blur-xl opacity-40 animate-pulse-slow"></div>
+                        <div class="relative rounded-2xl glass-card p-6 shadow-2xl border border-slate-200/50 dark:border-slate-700/50">
+                            <div class="flex items-center space-x-2 pb-4 mb-4 border-b border-slate-200 dark:border-slate-800">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-amber-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+                                <span class="text-xs font-mono text-slate-400 ml-2">rutuja_portfolio.js</span>
+                            </div>
+                            <pre class="font-mono text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed overflow-x-auto">
+<span class="text-brand-purple">const</span> <span class="text-brand-accent">developer</span> = {
+  name: <span class="text-emerald-500">'Rutuja Sukhadev Nevase'</span>,
+  degree: <span class="text-emerald-500">'BBA (Computer Applications)'</span>,
+  university: <span class="text-emerald-500">'SPPU'</span>,
+  skills: [
+    <span class="text-emerald-500">'HTML'</span>, <span class="text-emerald-500">'CSS'</span>, 
+    <span class="text-emerald-500">'JavaScript'</span>, <span class="text-emerald-500">'PHP'</span>,
+    <span class="text-emerald-500">'MySQL'</span>, <span class="text-emerald-500">'Java'</span>
+  ],
+  status: <span class="text-amber-500">'Ready for opportunities!'</span>
+};
+
+<span class="text-brand-purple">function</span> <span class="text-brand-500">buildAwesomeUI</span>() {
+  <span class="text-brand-purple">return</span> developer.skills.<span class="text-brand-accent">map</span>(skill => 
+    <span class="text-emerald-500">`Mastering ${skill}`</span>
+  );
+}
+                            </pre>
+                            <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500">
+                                <span><i class="fa-solid fa-code-commit text-brand-500"></i> Main Branch</span>
+                                <span><i class="fa-solid fa-check text-emerald-500"></i> 100% Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-brand-500 dark:text-brand-accent mb-2">About Me</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Driven by Curiosity & Code</p>
+                <div class="w-16 h-1.5 gradient-bg mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- Bio Card -->
+                <div class="glass-card p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-50 dark:bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Professional Background</h3>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                            I am a recent BBA in Computer Applications graduate from Savitribai Phule Pune University (M.S. Kakade College). Combining business perspective with IT acumen, I possess strong analytical, technical, and communication skills. 
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                            My journey in web development centers on creating user-centric frontend experiences while continuously strengthening backend knowledge in PHP and database management.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800/80 flex flex-wrap gap-4 text-sm text-slate-600 dark:text-slate-400">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-location-dot text-brand-500"></i>
+                            <span>Pune, Maharashtra, India</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-language text-brand-500"></i>
+                            <span>Basic English, Hindi, Marathi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education & Academic Details -->
+                <div class="glass-card p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-purple/10 text-brand-purple flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Education Timeline</h3>
+                        
+                        <div class="relative pl-6 border-l-2 border-brand-500/30 space-y-6">
+                            <div class="relative">
+                                <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-brand-500 ring-4 ring-slate-100 dark:ring-slate-900"></span>
+                                <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-accent">2023 - 2026</span>
+                                <h4 class="text-lg font-bold text-slate-900 dark:text-white mt-2">Bachelor of Business Administration in Computer Applications - BBA (CA)</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">M.S. Kakade College, Savitribai Phule Pune University</p>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">Specialized coursework in Web Technologies, Software Engineering, Database Systems, Java, and Business Management.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800/80">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Key Highlights & Leadership</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-200/60 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                <i class="fa-solid fa-trophy text-amber-500 mr-1"></i> Coding Competitions
+                            </span>
+                            <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-200/60 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                <i class="fa-solid fa-users text-brand-500 mr-1"></i> College Events Volunteer
+                            </span>
+                            <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-200/60 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                <i class="fa-solid fa-palette text-brand-purple mr-1"></i> UI/UX Enthusiast
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-brand-500 dark:text-brand-accent mb-2">Technical Proficiency</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Skills & Technologies</p>
+                <div class="w-16 h-1.5 gradient-bg mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Skills Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Skill 1: HTML5 & Responsive Design -->
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-500/50 transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 text-orange-500 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400">ADVANCED</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">HTML & CSS</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Expertise in structural semantic web design, modern layouts (Flexbox, Grid), animations, and mobile-first responsive interfaces.</p>
+                    <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                        <div class="bg-orange-500 h-full rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 2: JavaScript -->
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-500/50 transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400">INTERMEDIATE</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">JavaScript </h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Core DOM manipulation, event handling, async operations, dynamic client-side interactivity, and UI state updates.</p>
+                    <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                        <div class="bg-amber-500 h-full rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 3: PHP & MySQL -->
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-500/50 transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400">FOUNDATIONAL</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">PHP & MySQL</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Server-side scripting, form processing, database  operations, session management, and backend data integration.</p>
+                    <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                        <div class="bg-indigo-500 h-full rounded-full" style="width: 65%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 4: Java Fundamentals -->
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-500/50 transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-500 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400">CORE CONCEPTS</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">JAVA Programming</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Object-Oriented Programming (OOP), basic data structures, logic development, and problem solving.</p>
+                    <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                        <div class="bg-red-500 h-full rounded-full" style="width: 60%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 5: Version Control -->
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-500/50 transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-slate-500/10 text-slate-700 dark:text-slate-300 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400">WORKFLOW</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">GitHub</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4"> repository hosting, tracking code changes, and open-source project collaboration.</p>
+                    <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                        <div class="bg-slate-600 h-full rounded-full" style="width: 70%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 6: UI Design & Best Practices -->
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-500/50 transition-all duration-300 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-500 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-crop-simple"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400">UI/UX FOCUS</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Responsive UI & Design</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Focused on clean visual hierarchy, touch-friendly components, cross-browser compatibility, and user accessibility.</p>
+                    <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+                        <div class="bg-cyan-500 h-full rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-brand-500 dark:text-brand-accent mb-2">Portfolio Showcase</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Featured Academic & Web Projects</p>
+                <div class="w-16 h-1.5 gradient-bg mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Project 1: E-Commerce Jewellery Shop -->
+                <div class="glass-card rounded-2xl overflow-hidden shadow-lg border border-slate-200/60 dark:border-slate-800 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between group">
+                    <div>
+                        <!-- Project Visual Header -->
+                        <div class="h-52 bg-gradient-to-r from-amber-500/20 via-purple-500/20 to-indigo-500/20 relative flex items-center justify-center p-6 border-b border-slate-200 dark:border-slate-800">
+                            <div class="w-16 h-16 rounded-2xl bg-white dark:bg-slate-800 shadow-xl flex items-center justify-center text-3xl text-amber-500 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                            <span class="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+                                E-Commerce System
+                            </span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-brand-500 transition-colors">
+                                Jewellery Shop E-Commerce Website
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6">
+                                A comprehensive full-stack dynamic web solution engineered for online jewelry retail. Features item detail displays, dynamic customer review sections, product filtering, and an interactive contact interface.
+                            </p>
+
+                            <!-- Project Tech Badges -->
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-orange-500/10 text-orange-600 dark:text-orange-400">HTML</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-blue-500/10 text-blue-600 dark:text-blue-400">CSS</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-amber-500/10 text-amber-600 dark:text-amber-400">JavaScript</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">PHP</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-cyan-500/10 text-cyan-600 dark:text-cyan-400">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0 flex items-center justify-between">
+                        <button onclick="openModal('jewellery')" class="px-4 py-2.5 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-semibold hover:bg-brand-500 hover:text-white transition-all flex items-center space-x-2">
+                            <span>View Details</span>
+                            <i class="fa-solid fa-circle-info text-xs"></i>
+                        </button>
+                        <a href="https://github.com/rutujanevase-coder" target="_blank" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-brand-500 transition-colors">
+                            <i class="fa-brands fa-github text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Restaurant POS System -->
+                <div class="glass-card rounded-2xl overflow-hidden shadow-lg border border-slate-200/60 dark:border-slate-800 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between group">
+                    <div>
+                        <!-- Project Visual Header -->
+                        <div class="h-52 bg-gradient-to-r from-emerald-500/20 via-teal-500/20 to-brand-500/20 relative flex items-center justify-center p-6 border-b border-slate-200 dark:border-slate-800">
+                            <div class="w-16 h-16 rounded-2xl bg-white dark:bg-slate-800 shadow-xl flex items-center justify-center text-3xl text-emerald-500 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-utensils"></i>
+                            </div>
+                            <span class="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                                Management website
+                            </span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-brand-500 transition-colors">
+                                Restaurant Point of Sale (POS) System
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6">
+                                A tailored web-based POS software designed to streamline restaurant ordering workflows, menu item calculation, billing generation, and simple transaction tracking.
+                            </p>
+
+                            <!-- Project Tech Badges -->
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-orange-500/10 text-orange-600 dark:text-orange-400">HTML</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-blue-500/10 text-blue-600 dark:text-blue-400">CSS</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-amber-500/10 text-amber-600 dark:text-amber-400">JavaScript</span>
+                                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">PHP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0 flex items-center justify-between">
+                        <button onclick="openModal('pos')" class="px-4 py-2.5 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-semibold hover:bg-brand-500 hover:text-white transition-all flex items-center space-x-2">
+                            <span>View Details</span>
+                            <i class="fa-solid fa-circle-info text-xs"></i>
+                        </button>
+                        <a href="https://github.com/rutujanevase-coder" target="_blank" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-brand-500 transition-colors">
+                            <i class="fa-brands fa-github text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-brand-500 dark:text-brand-accent mb-2">Practical Exposure</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Experience & Training</p>
+                <div class="w-16 h-1.5 gradient-bg mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-4 md:ml-32 space-y-12">
+                    
+                    <!-- Item 1: Internship -->
+                    <div class="relative pl-6 sm:pl-8 group">
+                        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-brand-500 text-white flex items-center justify-center text-xs shadow-md group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        
+                        <div class="hidden md:block absolute -left-36 top-1 text-right w-28">
+                            <span class="text-xs font-bold text-brand-500 dark:text-brand-accent">May 2026</span>
+                            <p class="text-[11px] text-slate-400">1 Month</p>
+                        </div>
+
+                        <div class="glass-card p-6 rounded-2xl">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-white">Web Development Intern</h3>
+                                <span class="md:hidden text-xs font-bold px-2.5 py-1 rounded-full bg-brand-50 dark:bg-brand-500/10 text-brand-500">May 2026 (1 Month)</span>
+                            </div>
+                            <div class="text-sm font-semibold text-brand-purple mb-4">VaultofCodes.in</div>
+                            <ul class="space-y-2 text-slate-600 dark:text-slate-300 text-sm list-disc list-inside">
+                                <li>Completed an intensive 1-month practical internship focusing on web development fundamentals.</li>
+                                <li>Collaborated on building responsive web page layouts using HTML, CSS, and modern JavaScript.</li>
+                                <li>Gained practical hands-on experience in UI component styling, layout responsiveness, and debugging code structures.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Academic Projects & Java Practice -->
+                    <div class="relative pl-6 sm:pl-8 group">
+                        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-brand-purple text-white flex items-center justify-center text-xs shadow-md group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <div class="hidden md:block absolute -left-36 top-1 text-right w-28">
+                            <span class="text-xs font-bold text-slate-400">Academic</span>
+                            <p class="text-[11px] text-slate-400">2023 - 2026</p>
+                        </div>
+
+                        <div class="glass-card p-6 rounded-2xl">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-white">Frontend & Java Practical Projects</h3>
+                                <span class="md:hidden text-xs font-bold px-2.5 py-1 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-500">2023 - 2026</span>
+                            </div>
+                            <div class="text-sm font-semibold text-slate-500 mb-4">M.S. Kakade College / SPPU</div>
+                            <ul class="space-y-2 text-slate-600 dark:text-slate-300 text-sm list-disc list-inside">
+                                <li>Designed and deployed responsive frontend user interfaces for college mini-projects.</li>
+                                <li>Practiced object-oriented programming concepts using JAVA fundamentals.</li>
+                                <li>Participated in inter-college coding events and web layout challenges.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-brand-500 dark:text-brand-accent mb-2">Verified Achievement</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Certifications</p>
+                <div class="w-16 h-1.5 gradient-bg mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto">
+                <div class="glass-card p-8 rounded-3xl border border-brand-500/20 shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-brand-500/10 rounded-full blur-2xl pointer-events-none"></div>
+
+                    <div class="flex flex-col md:flex-row items-center gap-6">
+                        <div class="w-24 h-24 rounded-2xl gradient-bg flex-shrink-0 flex items-center justify-center text-white text-4xl shadow-lg">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+
+                        <div class="flex-grow text-center md:text-left space-y-2">
+                            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                                Verified Internship Certificate
+                            </span>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Web Development Internship</h3>
+                            <p class="text-sm font-semibold text-brand-500">VaultofCodes.in</p>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 text-xs text-slate-500 dark:text-slate-400">
+                                <div><span class="font-bold">Student ID:</span> 1022300545</div>
+                                <div><span class="font-bold">AICTE ID:</span> 12023015373</div>
+                                <div><span class="font-bold">Start Date:</span> May 25, 2026</div>
+                                <div><span class="font-bold">Duration:</span> 1 Month</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between text-xs text-slate-500 gap-4">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-shield-halved text-emerald-500"></i>
+                            <span>Official AICTE Recognized Partner Certificate</span>
+                        </div>
+                       
+                        <a href="internship certificate.pdf" target="_blank" class="font-semibold text-brand-500 hover:text-brand-purple transition-colors flex items-center space-x-1">
+    <span>View Certificate</span>
+</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-brand-500 dark:text-brand-accent mb-2">Let's Connect</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Get In Touch</p>
+                <div class="w-16 h-1.5 gradient-bg mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Contact Direct Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-50 dark:bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-wider">Email Me</h4>
+                            <a href="mailto:rutujanevase267@gmail.com" class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white hover:text-brand-500 transition-colors break-all">
+                                rutujanevase267@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-wider">Call / WhatsApp</h4>
+                            <a href="tel:+919623870434" class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white hover:text-brand-500 transition-colors">
+                                +91 9623870434
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-purple/10 text-brand-purple flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-wider">GitHub Profile</h4>
+                            <a href="https://github.com/rutujanevase-coder" target="_blank" rel="noopener noreferrer" class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white hover:text-brand-500 transition-colors">
+                                github.com/rutujanevase-coder
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Message Form -->
+                <div class="lg:col-span-7">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)" class="glass-card p-8 rounded-3xl space-y-6">
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">Send a Message</h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Your Name</label>
+                                <input type="text" id="name" required placeholder="Rutuja Nevase" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Your Email</label>
+                                <input type="email" id="email" required placeholder="rutu@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Subject</label>
+                            <input type="text" id="subject" required placeholder="Job Opportunity / Inquiry" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none transition-all">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Message</label>
+                            <textarea id="message" rows="4" required placeholder="Hi Rutuja, I would like to discuss..." class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl text-white font-bold gradient-bg shadow-lg hover:opacity-95 transition-opacity flex items-center justify-center space-x-2">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane text-sm"></i>
+                        </button>
+
+                        <div id="formSuccess" class="hidden p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 text-center text-sm font-semibold">
+                            Thank you! Your message has been sent successfully.
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-950/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:flex sm:items-center sm:justify-between text-sm text-slate-500">
+            <div>
+                &copy; <span id="year"></span> Rutuja Sukhadev Nevase. All rights reserved.
+            </div>
+            <div class="mt-4 sm:mt-0 flex justify-center space-x-6">
+                <a href="https://github.com/rutujanevase-coder" target="_blank" class="hover:text-brand-500 transition-colors">GitHub</a>
+                <a href="mailto:rutujanevase267@gmail.com" class="hover:text-brand-500 transition-colors">Email</a>
+                <a href="#home" class="hover:text-brand-500 transition-colors">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="projectModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm transition-opacity">
+        <div class="glass-card max-w-2xl w-full rounded-3xl p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 dark:border-slate-700">
+            <button onclick="closeModal()" class="absolute top-5 right-5 p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div id="modalContent">
+                <!-- Content inserted dynamically via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+   <script src="script.js" defer></script>
+</body>
+</html>
